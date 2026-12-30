@@ -188,18 +188,3 @@ The best valid results:
 - All the silhouettes are low, about 0.2, because the forest data changes gradually and has no clearly separated groups. This is a fact about the data, not a mistake.
 
 Thank you."
-
----
-
-## Short answers to possible questions
-
-| Question | Answer |
-|---|---|
-| Why do the optimizers work with K-Means? | It has centroids that we can move step by step, and a loss with a gradient |
-| Why not with Hierarchical and DBSCAN? | They have no gradient: one merges clusters, the other counts neighbours |
-| Why k = 2? | It had the highest silhouette; the loss always goes down with k, so it can not choose k alone |
-| Why a sample for the silhouette? | It compares every pair of points; 581,012 points are too many |
-| Why is Mini-Batch the fastest? | Every step uses only 1024 points, and it reached the minimum before seeing all the data |
-| Why is the silhouette low? | The data changes gradually and has no clearly separated groups |
-| Why did DBSCAN fail? | It needs dense regions separated by empty space; this data is connected |
-| What is the 5% rule? | It stops us from choosing results where a few outliers are alone in a cluster |
