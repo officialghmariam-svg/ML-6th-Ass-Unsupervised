@@ -25,6 +25,7 @@ measuring the quality with the **Silhouette score**, and comparing K-Means with 
 │   ├── 5_kmeans_adam.ipynb                          # K-Means + Adam
 │   └── 6_comparison_kmeans_hierarchical_dbscan.ipynb
 ├── images/
+├── presentation_script.md   # what to say in the presentation
 ├── requirements.txt
 └── README.md
 ```
